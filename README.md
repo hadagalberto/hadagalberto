@@ -65,6 +65,10 @@ public class Hadaga : Dev
 </tr>
 </table>
 
+## 🦾 Ciborgue exterminador de contribuições
+
+<img src="https://raw.githubusercontent.com/hadagalberto/hadagalberto/output/robot.svg" alt="Ciborgue atirando laser no gráfico de contribuições" width="100%"/>
+
 <p align="center">
   <sub>Achou útil? Deixa uma ⭐ no repo. Achou um bug? Abre uma issue, eu juro que leio.</sub><br/>
   <img src="https://komarev.com/ghpvc/?username=hadagalberto&color=3ddc84&style=flat-square&label=visitas" alt="Visitas ao perfil"/>
