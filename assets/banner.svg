@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hadagalberto Junior: open source pro ecossistema brasileiro">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx=".85" cy=".2" r=".6">
+      <stop offset="0" stop-color="#2ea043" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2ea043" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+
+      .scan { fill: #3fb950; opacity: .18; animation: scan 6s linear infinite; }
+      @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(340px); } }
+
+      .glyph { fill: #8b949e; opacity: 0; font-size: 20px; animation: float 10s linear infinite; }
+      @keyframes float {
+        0% { opacity: 0; transform: translateY(40px); }
+        15%, 85% { opacity: .18; }
+        100% { opacity: 0; transform: translateY(-80px); }
+      }
+
+      .dot { animation: none; }
+      .hello { fill: #8b949e; font-size: 20px; opacity: 0; animation: fadeup .8s ease-out .2s forwards; }
+      .title { fill: #f0f6fc; font-size: 62px; font-weight: 800; letter-spacing: -1.5px; opacity: 0; animation: fadeup .9s ease-out .45s forwards; }
+      @keyframes fadeup { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+      .tag { fill: #c9d1d9; font-size: 23px; opacity: 0; }
+      .t1 { animation: cycle 16s infinite 1.2s; }
+      .t2 { animation: cycle 16s infinite 5.2s; }
+      .t3 { animation: cycle 16s infinite 9.2s; }
+      .t4 { animation: cycle 16s infinite 13.2s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(12px); }
+        3%, 22% { opacity: 1; transform: translateY(0); }
+        25%, 100% { opacity: 0; transform: translateY(-12px); }
+      }
+      .prompt { fill: #3fb950; font-size: 23px; font-weight: 700; opacity: 0; animation: fadeup .6s ease-out 1s forwards; }
+      .cursor { fill: #3fb950; animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      .chip { opacity: 0; animation: fadeup .6s ease-out forwards; }
+      .chip rect { fill: #161b22; stroke: #30363d; }
+      .chip text { fill: #c9d1d9; font-size: 14px; font-weight: 600; }
+      .c1 { animation-delay: 1.4s; } .c2 { animation-delay: 1.55s; } .c3 { animation-delay: 1.7s; } .c4 { animation-delay: 1.85s; } .c5 { animation-delay: 2s; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .scan, .glyph, .cursor { animation: none; }
+        .hello, .title, .prompt, .chip { animation: none; opacity: 1; }
+        .tag { animation: none; }
+        .t1 { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#0d1117"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="2"/>
+
+    <!-- barra de janela de terminal -->
+    <rect width="1200" height="36" fill="#161b22"/>
+    <rect y="36" width="1200" height="1" fill="#30363d"/>
+    <circle cx="24" cy="18" r="6" fill="#30363d"/>
+    <circle cx="44" cy="18" r="6" fill="#30363d"/>
+    <circle cx="64" cy="18" r="6" fill="#30363d"/>
+    <text class="mono" x="600" y="23" text-anchor="middle" fill="#6e7681" font-size="13">hadagalberto@brasilia: ~</text>
+
+    <g class="mono">
+      <text class="glyph" x="920" y="110" style="animation-delay:0s">{ }</text>
+      <text class="glyph" x="1080" y="160" style="animation-delay:1.5s">&lt;/&gt;</text>
+      <text class="glyph" x="990" y="240" style="animation-delay:3s">R$</text>
+      <text class="glyph" x="860" y="210" style="animation-delay:4.5s">=&gt;</text>
+      <text class="glyph" x="1130" y="280" style="animation-delay:6s">fn</text>
+      <text class="glyph" x="1040" y="90" style="animation-delay:2.2s">0101</text>
+      <text class="glyph" x="900" y="290" style="animation-delay:5.2s">[]</text>
+    </g>
+
+    <text class="mono hello" x="64" y="92">// Olá, mundo. Eu sou o</text>
+    <text class="sans title" x="60" y="156">Hadagalberto Junior<tspan fill="#3fb950">.</tspan></text>
+
+    <g class="mono">
+      <text class="prompt" x="64" y="210">$</text>
+      <text class="tag t1" x="92" y="210">transformo burocracia brasileira em biblioteca</text>
+      <text class="tag t2" x="92" y="210">Pix · CNAB · SPED · NF-e · Open Finance</text>
+      <text class="tag t3" x="92" y="210">C# de dia, Rust de noite</text>
+      <text class="tag t4" x="92" y="210">tudo open source, direto de Brasília</text>
+    </g>
+
+    <g class="mono">
+      <g transform="translate(64 244)"><g class="chip c1"><rect x=".5" y=".5" width="72" height="31" rx="6"/><text x="36.5" y="21" text-anchor="middle">.NET</text></g></g>
+      <g transform="translate(146 244)"><g class="chip c2"><rect x=".5" y=".5" width="118" height="31" rx="6"/><text x="59.5" y="21" text-anchor="middle">TypeScript</text></g></g>
+      <g transform="translate(274 244)"><g class="chip c3"><rect x=".5" y=".5" width="68" height="31" rx="6"/><text x="34.5" y="21" text-anchor="middle">Rust</text></g></g>
+      <g transform="translate(352 244)"><g class="chip c4"><rect x=".5" y=".5" width="86" height="31" rx="6"/><text x="43.5" y="21" text-anchor="middle">Python</text></g></g>
+      <g transform="translate(448 244)"><g class="chip c5"><rect x=".5" y=".5" width="118" height="31" rx="6"/><text x="59.5" y="21" text-anchor="middle">PostgreSQL</text></g></g>
+    </g>
+  </g>
+</svg>
