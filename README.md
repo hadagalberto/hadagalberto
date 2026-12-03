@@ -65,14 +65,6 @@ public class Hadaga : Dev
 </tr>
 </table>
 
-## 🐍 A cobrinha come minhas contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hadagalberto/hadagalberto/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hadagalberto/hadagalberto/output/github-snake.svg"/>
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/hadagalberto/hadagalberto/output/github-snake.svg"/>
-</picture>
-
 <p align="center">
   <sub>Achou útil? Deixa uma ⭐ no repo. Achou um bug? Abre uma issue, eu juro que leio.</sub><br/>
   <img src="https://komarev.com/ghpvc/?username=hadagalberto&color=3ddc84&style=flat-square&label=visitas" alt="Visitas ao perfil"/>
